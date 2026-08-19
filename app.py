@@ -9,7 +9,7 @@ st.title("🌍 Global Seismic Trends Dashboard")
 # -----------------------------
 # LOAD DATA
 # -----------------------------
-df = pd.read_csv("earthquake_cleaned.csv")
+df = pd.read_csv("earthquake_dashboard.csv")
 
 # Convert time to datetime
 df["time"] = pd.to_datetime(df["time"], errors="coerce")
